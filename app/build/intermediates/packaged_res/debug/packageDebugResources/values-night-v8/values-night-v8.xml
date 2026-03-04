@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TermuxActivity.DayNight.NoActionBar" parent="Theme.TermuxApp.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vibrant_cyan</item>
+        <item name="colorPrimaryVariant">@color/neon_purple</item>
+        <item name="colorAccent">@color/neon_blue</item>
+
+        <item name="android:windowBackground">@drawable/starlight_background</item>
+
+        <item name="buttonBarButtonStyle">@style/TermuxActivity.Drawer.ButtonBarStyle.Vibrant</item>
+
+        <item name="termuxActivityDrawerBackground">@drawable/glass_drawer</item>
+        <item name="termuxActivityDrawerImageTint">@color/vibrant_cyan</item>
+
+        <item name="extraKeysButtonTextColor">@color/vibrant_cyan</item>
+        <item name="extraKeysButtonActiveTextColor">@color/text_primary_neon</item>
+        <item name="extraKeysButtonBackgroundColor">@color/deep_dark_background</item>
+        <item name="extraKeysButtonActiveBackgroundColor">@color/neon_purple</item>
+
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

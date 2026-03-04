@@ -1,0 +1,514 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.termux"
+4    android:installLocation="internalOnly"
+5    android:sharedUserId="com.termux"
+6    android:sharedUserLabel="@string/shared_user_label"
+7    android:versionCode="118"
+8    android:versionName="0.118.0" >
+9
+10    <uses-sdk
+11        android:minSdkVersion="21"
+12        android:targetSdkVersion="28" />
+13
+14    <uses-feature
+14-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:8:5-10:36
+15        android:name="android.hardware.touchscreen"
+15-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:9:9-52
+16        android:required="false" />
+16-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:10:9-33
+17    <uses-feature
+17-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:11:5-13:36
+18        android:name="android.software.leanback"
+18-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:12:9-49
+19        android:required="false" />
+19-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:13:9-33
+20
+21    <permission
+22        android:name="com.termux.permission.RUN_COMMAND"
+22-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:16:9-69
+23        android:description="@string/permission_run_command_description"
+23-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:17:9-73
+24        android:icon="@mipmap/ic_launcher"
+24-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:18:9-43
+25        android:label="@string/permission_run_command_label"
+25-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:19:9-61
+26        android:protectionLevel="dangerous" />
+26-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:20:9-44
+27
+28    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+28-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:22:5-79
+28-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:22:22-76
+29    <uses-permission android:name="android.permission.INTERNET" />
+29-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:23:5-67
+29-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:23:22-64
+30    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+30-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:24:5-80
+30-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:24:22-77
+31    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+31-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:25:5-81
+31-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:25:22-78
+32    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+32-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:26:5-111
+32-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:26:22-79
+33    <uses-permission android:name="android.permission.WAKE_LOCK" />
+33-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:27:5-68
+33-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:27:22-65
+34    <uses-permission android:name="android.permission.VIBRATE" />
+34-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:28:5-66
+34-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:28:22-63
+35    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+35-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:29:5-77
+35-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:29:22-74
+36    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+36-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:30:5-95
+36-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:30:22-92
+37    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+37-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:31:5-78
+37-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:31:22-75
+38    <uses-permission android:name="android.permission.READ_LOGS" />
+38-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:32:5-68
+38-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:32:22-65
+39    <uses-permission android:name="android.permission.DUMP" />
+39-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:33:5-63
+39-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:33:22-60
+40    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+40-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:34:5-80
+40-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:34:22-77
+41    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+41-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:35:5-83
+41-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:35:22-80
+42    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+42-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:36:5-81
+42-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:36:22-78
+43    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+43-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:37:5-114
+43-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:37:22-75
+44    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+44-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:38:5-78
+44-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:38:22-75
+45
+46    <permission
+46-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/9.2.1/transforms/f02ff7c5317878b2611b9ffcb7818e62/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+47        android:name="com.termux.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+47-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/9.2.1/transforms/f02ff7c5317878b2611b9ffcb7818e62/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+48        android:protectionLevel="signature" />
+48-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/9.2.1/transforms/f02ff7c5317878b2611b9ffcb7818e62/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+49
+50    <uses-permission android:name="com.termux.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+50-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/9.2.1/transforms/f02ff7c5317878b2611b9ffcb7818e62/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+50-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/9.2.1/transforms/f02ff7c5317878b2611b9ffcb7818e62/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+51
+52    <application
+52-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:40:5-233:19
+53        android:name="com.termux.app.TermuxApplication"
+53-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:41:9-46
+54        android:allowBackup="false"
+54-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:42:9-36
+55        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+55-->[androidx.core:core:1.13.1] /home/codespace/.gradle/caches/9.2.1/transforms/f02ff7c5317878b2611b9ffcb7818e62/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+56        android:banner="@drawable/banner"
+56-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:43:9-42
+57        android:debuggable="true"
+58        android:extractNativeLibs="true"
+59        android:icon="@mipmap/ic_launcher"
+59-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:44:9-43
+60        android:label="@string/application_name"
+60-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:45:9-49
+61        android:requestLegacyExternalStorage="true"
+61-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:46:9-52
+62        android:roundIcon="@mipmap/ic_launcher_round"
+62-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:47:9-54
+63        android:supportsRtl="false"
+63-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:48:9-36
+64        android:theme="@style/Theme.TermuxApp.DayNight.DarkActionBar" >
+64-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:49:9-70
+65        <activity
+65-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:52:9-75:20
+66            android:name="com.termux.app.TermuxActivity"
+66-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:53:13-47
+67            android:configChanges="orientation|screenSize|smallestScreenSize|density|screenLayout|keyboard|keyboardHidden|navigation"
+67-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:55:13-134
+68            android:exported="true"
+68-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:54:13-36
+69            android:label="@string/application_name"
+69-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:56:13-53
+70            android:launchMode="singleTask"
+70-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:57:13-44
+71            android:resizeableActivity="true"
+71-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:58:13-46
+72            android:theme="@style/Theme.TermuxActivity.DayNight.NoActionBar" >
+72-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:59:13-77
+73            <intent-filter>
+73-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:61:13-65:29
+74                <action android:name="android.intent.action.MAIN" />
+74-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:62:17-69
+74-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:62:25-66
+75
+76                <category android:name="android.intent.category.LAUNCHER" />
+76-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:64:17-77
+76-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:64:27-74
+77            </intent-filter>
+78            <intent-filter>
+78-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:66:13-70:29
+79                <action android:name="android.intent.action.MAIN" />
+79-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:62:17-69
+79-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:62:25-66
+80
+81                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+81-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:69:17-86
+81-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:69:27-83
+82            </intent-filter>
+83
+84            <meta-data
+84-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:72:13-74:53
+85                android:name="android.app.shortcuts"
+85-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:73:17-53
+86                android:resource="@xml/shortcuts" />
+86-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:74:17-50
+87        </activity>
+88
+89        <activity-alias
+89-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:77:9-89:26
+90            android:name="com.termux.HomeActivity"
+90-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:78:13-41
+91            android:exported="true"
+91-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:79:13-36
+92            android:targetActivity="com.termux.app.TermuxActivity" >
+92-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:80:13-57
+93
+94            <!-- Launch activity automatically on boot on Android Things devices -->
+95            <intent-filter>
+95-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:83:13-88:29
+96                <action android:name="android.intent.action.MAIN" />
+96-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:62:17-69
+96-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:62:25-66
+97
+98                <category android:name="android.intent.category.IOT_LAUNCHER" />
+98-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:86:17-81
+98-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:86:27-78
+99                <category android:name="android.intent.category.DEFAULT" />
+99-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:87:17-76
+99-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:87:27-73
+100            </intent-filter>
+101        </activity-alias>
+102
+103        <activity
+103-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:91:9-97:35
+104            android:name="com.termux.app.activities.HelpActivity"
+104-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:92:13-56
+105            android:exported="false"
+105-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:93:13-37
+106            android:label="@string/application_name"
+106-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:94:13-53
+107            android:parentActivityName="com.termux.app.TermuxActivity"
+107-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:95:13-61
+108            android:resizeableActivity="true" />
+108-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:96:13-46
+109        <activity
+109-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:99:9-103:75
+110            android:name="com.termux.app.activities.SettingsActivity"
+110-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:100:13-60
+111            android:exported="true"
+111-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:101:13-36
+112            android:label="@string/title_activity_termux_settings"
+112-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:102:13-67
+113            android:theme="@style/Theme.TermuxApp.DayNight.NoActionBar" />
+113-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:103:13-72
+114        <activity
+114-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:105:9-108:57
+115            android:name="com.termux.shared.activities.ReportActivity"
+115-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:106:13-61
+116            android:documentLaunchMode="intoExisting"
+116-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:108:13-54
+117            android:theme="@style/Theme.MarkdownViewActivity.DayNight" />
+117-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:107:13-71
+118        <activity
+119            android:name="com.termux.app.api.file.FileReceiverActivity"
+119-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:111:13-62
+120            android:excludeFromRecents="true"
+120-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:112:13-46
+121            android:exported="false"
+121-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:113:13-37
+122            android:noHistory="true"
+122-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:114:13-37
+123            android:resizeableActivity="true"
+123-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:115:13-46
+124            android:taskAffinity="com.termux.filereceiver" >
+124-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:116:13-71
+125        </activity>
+126
+127        <activity-alias
+127-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:141:9-158:26
+128            android:name="com.termux.app.api.file.FileViewReceiverActivity"
+128-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:142:13-66
+129            android:exported="true"
+129-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:143:13-36
+130            android:targetActivity="com.termux.app.api.file.FileReceiverActivity" >
+130-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:144:13-72
+131
+132            <!-- Accept multiple file types to let Termux be usable as generic file viewer. -->
+133            <intent-filter>
+133-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:147:13-157:29
+134                <action android:name="android.intent.action.VIEW" />
+134-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:148:17-69
+134-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:148:25-66
+135
+136                <category android:name="android.intent.category.DEFAULT" />
+136-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:87:17-76
+136-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:87:27-73
+137
+138                <data android:mimeType="application/*" />
+138-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+138-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+139                <data android:mimeType="audio/*" />
+139-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+139-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+140                <data android:mimeType="image/*" />
+140-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+140-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+141                <data android:mimeType="text/*" />
+141-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+141-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+142                <data android:mimeType="video/*" />
+142-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+142-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+143            </intent-filter>
+144        </activity-alias>
+145        <activity-alias
+145-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:120:9-139:26
+146            android:name="com.termux.app.api.file.FileShareReceiverActivity"
+146-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:121:13-67
+147            android:exported="true"
+147-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:122:13-36
+148            android:targetActivity="com.termux.app.api.file.FileReceiverActivity" >
+148-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:123:13-72
+149
+150            <!-- Accept multiple file types when sending. -->
+151            <intent-filter>
+151-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:126:13-138:29
+152                <action android:name="android.intent.action.SEND" />
+152-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:127:17-69
+152-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:127:25-66
+153
+154                <category android:name="android.intent.category.DEFAULT" />
+154-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:87:17-76
+154-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:87:27-73
+155
+156                <data android:mimeType="application/*" />
+156-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+156-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+157                <data android:mimeType="audio/*" />
+157-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+157-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+158                <data android:mimeType="image/*" />
+158-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+158-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+159                <data android:mimeType="message/*" />
+159-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+159-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+160                <data android:mimeType="multipart/*" />
+160-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+160-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+161                <data android:mimeType="text/*" />
+161-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+161-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+162                <data android:mimeType="video/*" />
+162-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:17-58
+162-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:131:23-55
+163            </intent-filter>
+164        </activity-alias>
+165
+166        <provider
+167            android:name="com.termux.filepicker.TermuxDocumentsProvider"
+167-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:161:13-63
+168            android:authorities="com.termux.documents"
+168-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:162:13-67
+169            android:exported="true"
+169-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:163:13-36
+170            android:grantUriPermissions="true"
+170-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:164:13-47
+171            android:permission="android.permission.MANAGE_DOCUMENTS" >
+171-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:165:13-69
+172            <intent-filter>
+172-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:166:13-168:29
+173                <action android:name="android.content.action.DOCUMENTS_PROVIDER" />
+173-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:167:17-84
+173-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:167:25-81
+174            </intent-filter>
+175        </provider>
+176        <provider
+177            android:name="com.termux.app.TermuxOpenReceiver$ContentProvider"
+177-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:172:13-67
+178            android:authorities="com.termux.files"
+178-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:173:13-63
+179            android:exported="true"
+179-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:174:13-36
+180            android:grantUriPermissions="true"
+180-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:175:13-47
+181            android:permission="com.termux.permission.RUN_COMMAND" />
+181-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:176:13-79
+182
+183        <receiver
+183-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:179:9-181:40
+184            android:name="com.termux.app.TermuxOpenReceiver"
+184-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:180:13-51
+185            android:exported="false" />
+185-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:181:13-37
+186        <receiver
+186-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:183:9-189:20
+187            android:name="com.termux.app.event.SystemEventReceiver"
+187-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:184:13-58
+188            android:exported="false" >
+188-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:185:13-37
+189            <intent-filter>
+189-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:186:13-188:29
+190                <action android:name="android.intent.action.BOOT_COMPLETED" />
+190-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:187:17-79
+190-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:187:25-76
+191            </intent-filter>
+192        </receiver>
+193        <receiver
+193-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:191:9-193:40
+194            android:name="com.termux.shared.activities.ReportActivity$ReportActivityBroadcastReceiver"
+194-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:192:13-93
+195            android:exported="false" />
+195-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:193:13-37
+196
+197        <service
+197-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:196:9-198:40
+198            android:name="com.termux.app.TermuxService"
+198-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:197:13-46
+199            android:exported="false" />
+199-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:198:13-37
+200        <service
+201            android:name="com.termux.app.RunCommandService"
+201-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:201:13-50
+202            android:exported="true"
+202-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:202:13-36
+203            android:permission="com.termux.permission.RUN_COMMAND" >
+203-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:203:13-79
+204            <intent-filter>
+204-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:204:13-206:29
+205                <action android:name="com.termux.RUN_COMMAND" />
+205-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:205:25-74
+206            </intent-filter>
+207        </service>
+208
+209        <!--
+210        This (or rather, value 2.1 or higher) is needed to make the Samsung Galaxy S8 mark the
+211        app with "This app is optimized to run in full screen."
+212        -->
+213        <meta-data
+213-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:212:9-214:36
+214            android:name="android.max_aspect"
+214-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:213:13-46
+215            android:value="10.0" />
+215-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:214:13-33
+216
+217        <!-- https://developer.samsung.com/samsung-dex/modify-optimizing.html -->
+218
+219
+220        <!-- Version < 3.0. DeX Mode and Screen Mirroring support -->
+221        <meta-data
+221-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:220:9-222:36
+222            android:name="com.samsung.android.keepalive.density"
+222-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:221:13-65
+223            android:value="true" />
+223-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:222:13-33
+224
+225        <!-- Version >= 3.0. DeX Dual Mode support -->
+226        <meta-data
+226-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:225:9-227:36
+227            android:name="com.samsung.android.multidisplay.keep_process_alive"
+227-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:226:13-79
+228            android:value="true" />
+228-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:227:13-33
+229        <meta-data
+229-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:229:9-231:36
+230            android:name="com.sec.android.support.multiwindow"
+230-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:230:13-63
+231            android:value="true" />
+231-->/workspaces/termux-ai/app/src/main/AndroidManifest.xml:231:13-33
+232
+233        <uses-library
+233-->[androidx.window:window:1.1.0] /home/codespace/.gradle/caches/9.2.1/transforms/f617c8fd2536f95193c0bc31c83d5252/transformed/window-1.1.0/AndroidManifest.xml:23:9-25:40
+234            android:name="androidx.window.extensions"
+234-->[androidx.window:window:1.1.0] /home/codespace/.gradle/caches/9.2.1/transforms/f617c8fd2536f95193c0bc31c83d5252/transformed/window-1.1.0/AndroidManifest.xml:24:13-54
+235            android:required="false" />
+235-->[androidx.window:window:1.1.0] /home/codespace/.gradle/caches/9.2.1/transforms/f617c8fd2536f95193c0bc31c83d5252/transformed/window-1.1.0/AndroidManifest.xml:25:13-37
+236        <uses-library
+236-->[androidx.window:window:1.1.0] /home/codespace/.gradle/caches/9.2.1/transforms/f617c8fd2536f95193c0bc31c83d5252/transformed/window-1.1.0/AndroidManifest.xml:26:9-28:40
+237            android:name="androidx.window.sidecar"
+237-->[androidx.window:window:1.1.0] /home/codespace/.gradle/caches/9.2.1/transforms/f617c8fd2536f95193c0bc31c83d5252/transformed/window-1.1.0/AndroidManifest.xml:27:13-51
+238            android:required="false" />
+238-->[androidx.window:window:1.1.0] /home/codespace/.gradle/caches/9.2.1/transforms/f617c8fd2536f95193c0bc31c83d5252/transformed/window-1.1.0/AndroidManifest.xml:28:13-37
+239
+240        <provider
+240-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/9.2.1/transforms/87c20fc5899890076cfb2ffa99d0e0e5/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+241            android:name="androidx.startup.InitializationProvider"
+241-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/9.2.1/transforms/87c20fc5899890076cfb2ffa99d0e0e5/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+242            android:authorities="com.termux.androidx-startup"
+242-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/9.2.1/transforms/87c20fc5899890076cfb2ffa99d0e0e5/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+243            android:exported="false" >
+243-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/9.2.1/transforms/87c20fc5899890076cfb2ffa99d0e0e5/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+244            <meta-data
+244-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/9.2.1/transforms/87c20fc5899890076cfb2ffa99d0e0e5/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+245                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+245-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/9.2.1/transforms/87c20fc5899890076cfb2ffa99d0e0e5/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+246                android:value="androidx.startup" />
+246-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/9.2.1/transforms/87c20fc5899890076cfb2ffa99d0e0e5/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+247            <meta-data
+247-->[androidx.lifecycle:lifecycle-process:2.6.2] /home/codespace/.gradle/caches/9.2.1/transforms/48a360cc2a30315e265538746f0f5a7d/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+248                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+248-->[androidx.lifecycle:lifecycle-process:2.6.2] /home/codespace/.gradle/caches/9.2.1/transforms/48a360cc2a30315e265538746f0f5a7d/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+249                android:value="androidx.startup" />
+249-->[androidx.lifecycle:lifecycle-process:2.6.2] /home/codespace/.gradle/caches/9.2.1/transforms/48a360cc2a30315e265538746f0f5a7d/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+250            <meta-data
+250-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+251                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+251-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+252                android:value="androidx.startup" />
+252-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+253        </provider>
+254
+255        <receiver
+255-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+256            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+256-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+257            android:directBootAware="false"
+257-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+258            android:enabled="true"
+258-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+259            android:exported="true"
+259-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+260            android:permission="android.permission.DUMP" >
+260-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+261            <intent-filter>
+261-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+262                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+262-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+262-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+263            </intent-filter>
+264            <intent-filter>
+264-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+265                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+265-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+265-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+266            </intent-filter>
+267            <intent-filter>
+267-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+268                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+268-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+268-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+269            </intent-filter>
+270            <intent-filter>
+270-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+271                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+271-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+271-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/9.2.1/transforms/68d0f2994d6eec3b56ba5d4079c1d70d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+272            </intent-filter>
+273        </receiver>
+274    </application>
+275
+276</manifest>

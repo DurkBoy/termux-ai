@@ -27,6 +27,7 @@
                 android:id="@+id/terminal_view"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
+                android:background="@drawable/starlight_background"
                 android:defaultFocusHighlightEnabled="false"
                 android:focusableInTouchMode="true"
                 android:scrollbarThumbVertical="@drawable/terminal_scroll_shape"
@@ -43,7 +44,7 @@
                 android:dividerHeight="0dp"
                 android:descendantFocusability="blocksDescendants"
                 android:orientation="vertical"
-                android:background="?attr/termuxActivityDrawerBackground">
+                android:background="@drawable/glass_drawer">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -98,7 +99,7 @@
                 android:layout_height="match_parent"
                 android:layout_gravity="end"
                 android:orientation="vertical"
-                android:background="?attr/termuxActivityDrawerBackground">
+                android:background="@drawable/glass_drawer">
 
                 <include
                     android:id="@+id/ai_assistant_container"

@@ -1,0 +1,202 @@
+[
+    {
+        "merged": "com.termux.app-debug-41:/drawable_terminal_scroll_shape.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/terminal_scroll_shape.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_terminal_view_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_terminal_view_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_terminal_io_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_terminal_io_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/layout_activity_termux.xml.flat",
+        "source": "com.termux.app-main-43:/layout/activity_termux.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_session_ripple.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/session_ripple.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_current_session_black.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/current_session_black.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_ic_service_notification.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/ic_service_notification.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_api_debugging_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_api_debugging_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_glass_drawer.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/glass_drawer.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_tasker_debugging_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_tasker_debugging_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_session_background_black_selected.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/session_background_black_selected.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_api_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_api_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_float_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_float_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/layout_view_terminal_toolbar_extra_keys.xml.flat",
+        "source": "com.termux.app-main-43:/layout/view_terminal_toolbar_extra_keys.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_shortcuts.xml.flat",
+        "source": "com.termux.app-main-43:/xml/shortcuts.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_neon_trim.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/neon_trim.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/layout_item_ai_message.xml.flat",
+        "source": "com.termux.app-main-43:/layout/item_ai_message.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/layout_view_terminal_toolbar_text_input.xml.flat",
+        "source": "com.termux.app-main-43:/layout/view_terminal_toolbar_text_input.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_current_session.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/current_session.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_widget_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_widget_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/layout_activity_settings.xml.flat",
+        "source": "com.termux.app-main-43:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_session_background_selected.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/session_background_selected.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/layout_preference_markdown_text.xml.flat",
+        "source": "com.termux.app-main-43:/layout/preference_markdown_text.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_debugging_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_debugging_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.termux.app-main-43:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_float_debugging_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_float_debugging_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_ic_new_session.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/ic_new_session.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_widget_debugging_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_widget_debugging_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/layout_drawer_ai_assistant.xml.flat",
+        "source": "com.termux.app-main-43:/layout/drawer_ai_assistant.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.termux.app-main-43:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_ic_settings.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_banner.png.flat",
+        "source": "com.termux.app-main-43:/drawable/banner.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_session_ripple_black.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/session_ripple_black.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_glowing_border_shape.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/glowing_border_shape.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/layout_item_terminal_sessions_list.xml.flat",
+        "source": "com.termux.app-main-43:/layout/item_terminal_sessions_list.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_ic_foreground.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/ic_foreground.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/drawable_starlight_background.xml.flat",
+        "source": "com.termux.app-main-43:/drawable/starlight_background.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_termux_tasker_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/termux_tasker_preferences.xml"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.termux.app-main-43:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.termux.app-debug-41:/xml_root_preferences.xml.flat",
+        "source": "com.termux.app-main-43:/xml/root_preferences.xml"
+    }
+]

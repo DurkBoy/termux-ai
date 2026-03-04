@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Base deep navy/black -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/deep_dark_background" />
+        </shape>
+    </item>
+
+    <!-- Subtle diagonal purple-blue gradient overlay -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#0A0E1A"
+                android:centerColor="#040417"
+                android:endColor="#0A0526"
+                android:angle="45" />
+        </shape>
+    </item>
+
+    <!-- Soft vignette to focus center -->
+    <item>
+        <shape>
+            <gradient
+                android:type="radial"
+                android:gradientRadius="800"
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:startColor="#00000000"
+                android:endColor="#80000000" />
+        </shape>
+    </item>
+
+</layer-list>

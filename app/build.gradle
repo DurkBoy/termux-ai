@@ -60,11 +60,11 @@ android {
         manifestPlaceholders.TERMUX_TASKER_APP_NAME = "Termux:Tasker"
         manifestPlaceholders.TERMUX_WIDGET_APP_NAME = "Termux:Widget"
 
-        externalNativeBuild {
-            ndkBuild {
-                cFlags "-std=c11", "-Wall", "-Wextra", "-Werror", "-Os", "-fno-stack-protector", "-Wl,--gc-sections"
-            }
-        }
+        // externalNativeBuild {
+        //     ndkBuild {
+        //         cFlags "-std=c11", "-Wall", "-Wextra", "-Werror", "-Os", "-fno-stack-protector", "-Wl,--gc-sections"
+        //     }
+        // }
 
         splits {
             abi {
@@ -106,11 +106,11 @@ android {
         targetCompatibility JavaVersion.VERSION_1_8
     }
 
-    externalNativeBuild {
-        ndkBuild {
-            path "src/main/cpp/Android.mk"
-        }
-    }
+    // externalNativeBuild {
+    //     ndkBuild {
+    //         path "src/main/cpp/Android.mk"
+    //     }
+    // }
 
     lint {
         disable 'ProtectedPermissions'

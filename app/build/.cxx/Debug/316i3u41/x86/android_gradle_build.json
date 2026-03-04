@@ -1,0 +1,82 @@
+{
+  "buildFiles": [
+    "/workspaces/termux-ai/app/src/main/cpp/Android.mk"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/workspaces/termux-ai/android-sdk/ndk/29.0.14206865/ndk-build",
+      "NDK_PROJECT_PATH\u003dnull",
+      "APP_BUILD_SCRIPT\u003d/workspaces/termux-ai/app/src/main/cpp/Android.mk",
+      "APP_ABI\u003dx86",
+      "NDK_ALL_ABIS\u003dx86",
+      "NDK_DEBUG\u003d1",
+      "APP_PLATFORM\u003dandroid-21",
+      "NDK_OUT\u003d/workspaces/termux-ai/app/build/intermediates/cxx/Debug/316i3u41/obj",
+      "NDK_LIBS_OUT\u003d/workspaces/termux-ai/app/build/intermediates/cxx/Debug/316i3u41/lib",
+      "APP_CFLAGS+\u003d-std\u003dc11",
+      "APP_CFLAGS+\u003d-Wall",
+      "APP_CFLAGS+\u003d-Wextra",
+      "APP_CFLAGS+\u003d-Werror",
+      "APP_CFLAGS+\u003d-Os",
+      "APP_CFLAGS+\u003d-fno-stack-protector",
+      "APP_CFLAGS+\u003d-Wl,--gc-sections",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/workspaces/termux-ai/android-sdk/ndk/29.0.14206865/ndk-build",
+    "NDK_PROJECT_PATH\u003dnull",
+    "APP_BUILD_SCRIPT\u003d/workspaces/termux-ai/app/src/main/cpp/Android.mk",
+    "APP_ABI\u003dx86",
+    "NDK_ALL_ABIS\u003dx86",
+    "NDK_DEBUG\u003d1",
+    "APP_PLATFORM\u003dandroid-21",
+    "NDK_OUT\u003d/workspaces/termux-ai/app/build/intermediates/cxx/Debug/316i3u41/obj",
+    "NDK_LIBS_OUT\u003d/workspaces/termux-ai/app/build/intermediates/cxx/Debug/316i3u41/lib",
+    "APP_CFLAGS+\u003d-std\u003dc11",
+    "APP_CFLAGS+\u003d-Wall",
+    "APP_CFLAGS+\u003d-Wextra",
+    "APP_CFLAGS+\u003d-Werror",
+    "APP_CFLAGS+\u003d-Os",
+    "APP_CFLAGS+\u003d-fno-stack-protector",
+    "APP_CFLAGS+\u003d-Wl,--gc-sections",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "termux-bootstrap-debug-x86": {
+      "buildCommandComponents": [
+        "/workspaces/termux-ai/android-sdk/ndk/29.0.14206865/ndk-build",
+        "NDK_PROJECT_PATH\u003dnull",
+        "APP_BUILD_SCRIPT\u003d/workspaces/termux-ai/app/src/main/cpp/Android.mk",
+        "APP_ABI\u003dx86",
+        "NDK_ALL_ABIS\u003dx86",
+        "NDK_DEBUG\u003d1",
+        "APP_PLATFORM\u003dandroid-21",
+        "NDK_OUT\u003d/workspaces/termux-ai/app/build/intermediates/cxx/Debug/316i3u41/obj",
+        "NDK_LIBS_OUT\u003d/workspaces/termux-ai/app/build/intermediates/cxx/Debug/316i3u41/lib",
+        "APP_CFLAGS+\u003d-std\u003dc11",
+        "APP_CFLAGS+\u003d-Wall",
+        "APP_CFLAGS+\u003d-Wextra",
+        "APP_CFLAGS+\u003d-Werror",
+        "APP_CFLAGS+\u003d-Os",
+        "APP_CFLAGS+\u003d-fno-stack-protector",
+        "APP_CFLAGS+\u003d-Wl,--gc-sections",
+        "/workspaces/termux-ai/app/build/intermediates/cxx/Debug/316i3u41/obj/local/x86/libtermux-bootstrap.so"
+      ],
+      "toolchain": "toolchain-x86",
+      "abi": "x86",
+      "artifactName": "termux-bootstrap",
+      "output": "/workspaces/termux-ai/app/build/intermediates/cxx/Debug/316i3u41/obj/local/x86/libtermux-bootstrap.so"
+    }
+  },
+  "toolchains": {
+    "toolchain-x86": {
+      "cCompilerExecutable": "/workspaces/termux-ai/android-sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/linux-x86_64/bin/clang"
+    }
+  },
+  "cFileExtensions": [
+    "S",
+    "c"
+  ],
+  "cppFileExtensions": []
+}

@@ -5,11 +5,11 @@
         <item name="colorPrimaryVariant">@color/neon_purple</item>
         <item name="colorAccent">@color/neon_blue</item>
 
-        <item name="android:windowBackground">@color/deep_dark_background</item>
+        <item name="android:windowBackground">@drawable/starlight_background</item>
 
         <item name="buttonBarButtonStyle">@style/TermuxActivity.Drawer.ButtonBarStyle.Vibrant</item>
 
-        <item name="termuxActivityDrawerBackground">@color/dark_charcoal</item>
+        <item name="termuxActivityDrawerBackground">@drawable/glass_drawer</item>
         <item name="termuxActivityDrawerImageTint">@color/vibrant_cyan</item>
 
         <item name="extraKeysButtonTextColor">@color/vibrant_cyan</item>

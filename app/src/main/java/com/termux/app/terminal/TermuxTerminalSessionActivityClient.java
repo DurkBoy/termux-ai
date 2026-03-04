@@ -521,7 +521,14 @@ public class TermuxTerminalSessionActivityClient extends TermuxTerminalSessionCl
         if (!mActivity.isVisible()) return;
         TerminalSession session = mActivity.getCurrentSession();
         if (session != null && session.getEmulator() != null) {
-            mActivity.getWindow().getDecorView().setBackgroundColor(session.getEmulator().mColors.mCurrentColors[TextStyle.COLOR_INDEX_BACKGROUND]);
+            int bg = session.getEmulator().mColors.mCurrentColors[TextStyle.COLOR_INDEX_BACKGROUND];
+            int defaultBg = TerminalColors.COLOR_SCHEME.mDefaultColors[TextStyle.COLOR_INDEX_BACKGROUND];
+            if (bg != defaultBg) {
+                mActivity.getWindow().getDecorView().setBackgroundColor(bg);
+            } else {
+                // If using the default terminal color scheme, keep the themed drawable background visible.
+                mActivity.getWindow().getDecorView().setBackgroundColor(android.graphics.Color.TRANSPARENT);
+            }
         }
     }
 
